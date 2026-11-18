@@ -1,0 +1,12 @@
+node_modules
+
+# added before upload
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*cookies*
+config.toml
+*.log
+*.sqlite

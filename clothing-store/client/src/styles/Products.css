@@ -1,0 +1,126 @@
+/* Products Page Styles - Desert Minimalist */
+.products-page {
+  background-color: var(--bg-main);
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+.products-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.products-header {
+  text-align: center;
+  margin-bottom: 60px;
+  padding: 100px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.products-title {
+  color: var(--text-main);
+  font-size: 3.5rem;
+  margin: 0 0 15px 0;
+  text-transform: uppercase;
+  letter-spacing: 10px;
+  font-weight: 900;
+}
+
+.products-subtitle {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 0 auto;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.filter-container {
+  background-color: var(--bg-card);
+  padding: 20px 0;
+  margin-bottom: 50px;
+  border-bottom: 1px solid var(--border-light);
+  position: sticky;
+  top: 85px;
+  z-index: 100;
+}
+
+.category-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+}
+
+.category-button {
+  background-color: transparent;
+  color: var(--text-main);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  padding: 10px 0;
+  position: relative;
+}
+
+.category-button::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--primary);
+  transition: width 0.3s;
+}
+
+.category-button:hover::after,
+.active-category::after {
+  width: 100%;
+}
+
+.active-category {
+  color: var(--primary);
+}
+
+.results-info {
+  margin-bottom: 30px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+/* Search Results */
+.search-results-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.search-query {
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.clear-search-btn {
+  background-color: var(--text-main);
+  color: white;
+  padding: 8px 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}

@@ -1,0 +1,135 @@
+/* Admin Header - Desert Minimalist */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 40px;
+  background-color: var(--text-main);
+  color: #fff;
+  box-shadow: var(--shadow-soft);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.admin-logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.admin-logo-link {
+  color: var(--border-light);
+  text-decoration: none;
+}
+
+.admin-nav-list {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.admin-nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+.admin-nav-link:hover {
+  color: var(--primary);
+}
+
+.admin-logout-button {
+  background-color: transparent;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+  padding: 8px 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  transition: all 0.3s;
+}
+
+.admin-logout-button:hover {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+/* Hamburger Menu Icon */
+.admin-hamburger-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 25px;
+  height: 18px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.admin-hamburger-bar {
+  width: 100%;
+  height: 2px;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+/* Mobile Menu */
+.admin-mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--text-main);
+  z-index: 1000;
+  transition: right 0.3s ease;
+  padding: 80px 40px;
+}
+
+.admin-mobile-menu.open {
+  right: 0;
+}
+
+.admin-mobile-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.admin-mobile-nav-link {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.admin-mobile-logout-btn {
+  background: none;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  text-align: left;
+  width: fit-content;
+}
+
+/* Desktop vs Mobile display */
+.admin-desktop-nav {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .admin-desktop-nav {
+    display: block;
+  }
+  
+  .admin-hamburger-icon {
+    display: none;
+  }
+}
