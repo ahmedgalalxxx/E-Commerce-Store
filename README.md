@@ -1,4 +1,4 @@
-# Aura Luxe Store
+# E-Commerce Store
 
 A full-stack clothing e-commerce app: a React storefront and admin panel on top of a Node.js/Express REST API with JWT auth and an embedded SQLite database. It runs with no external database to install.
 
