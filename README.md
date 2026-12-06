@@ -34,8 +34,8 @@ A full-stack clothing e-commerce app: a React storefront and admin panel on top 
 Requires Node.js 18+ and npm.
 
 ```bash
-git clone https://github.com/ahmedgalalxxx/aura-luxe-store.git
-cd aura-luxe-store/clothing-store
+git clone https://github.com/ahmedgalalxxx/ecommerce-store.git
+cd ecommerce-store/clothing-store
 ```
 
 **1. API** (port 5002)
