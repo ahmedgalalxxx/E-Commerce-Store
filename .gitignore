@@ -10,3 +10,7 @@ node_modules
 config.toml
 *.log
 *.sqlite
+
+.DS_Store
+build/
+database.sqlite

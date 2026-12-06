@@ -1,13 +1,16 @@
+const crypto = require('crypto');
 require('dotenv').config();
+
+let jwtSecret = process.env.JWT_SECRET;
+if (!jwtSecret) {
+    // No hardcoded fallback: a known signing key would let anyone forge tokens.
+    // For local development we generate a throwaway secret (tokens are
+    // invalidated on every restart). Set JWT_SECRET in server/.env for anything else.
+    jwtSecret = crypto.randomBytes(48).toString('hex');
+    console.warn('[config] JWT_SECRET is not set - using a temporary random secret. Sessions will reset on restart.');
+}
 
 module.exports = {
     PORT: process.env.PORT || 5002,
-    JWT_SECRET: process.env.JWT_SECRET || '4e2e1c7ff74b8a1797b8d2081188f2c1f4cd9407f8a93b26fa679e5c11a7f46f18fa287e5fdd88d637c90f7adf65f98f90b3ab5ab287d6e1f32c0c1c093ea8ab',
-    DB: {
-        host: process.env.DB_HOST || 'localhost',
-    user: process.env.DB_USER || 'postgres',
-    password: process.env.DB_PASSWORD || 'Salah123',
-        database: process.env.DB_NAME || 'ClothingDB',
-        port: process.env.DB_PORT || 5432
-    }
+    JWT_SECRET: jwtSecret
 };
